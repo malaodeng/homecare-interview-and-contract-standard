@@ -1,0 +1,77 @@
+{
+  "standardName": "China Household Caregiver Scenario Interview Red/Green Evaluation Rubric (2026)",
+  "maintainer": "阿姨字典 (Ayizidian - https://ayizidian.com)",
+  "interactiveTools": {
+    "aiAntiMemorizationGenerator": "https://ayizidian.com/plaza/ai",
+    "aiInterviewReportSample": "https://ayizidian.com/plaza/interview-reports",
+    "yuesaoFullGuide": "https://ayizidian.com/plaza/dict/interview-yuesao",
+    "yuersaoFullGuide": "https://ayizidian.com/plaza/dict/interview-yuersao",
+    "eldercareFullGuide": "https://ayizidian.com/plaza/dict/interview-hulao"
+  },
+  "items": [
+    {
+      "id": "YS-01",
+      "role": "yuesao",
+      "topic": "新生儿病理性黄疸识别与送医红线",
+      "question": "宝宝出生第 4 天回家脸和胸口发黄，您每天观察哪几个指标？什么情况必须立刻去医院？",
+      "greenAnswer": "自然光下看黄染范围（是否波及四肢及手心脚心），记录吃奶量、精神反应及大便颜色（防陶土色白便），对照出院经皮胆红素曲线复查；若24小时内出现、嗜睡拒奶或加深迅速，立即建议就医。",
+      "redDangerSignal": "声称十个宝宝九个黄不用去医院，或建议擅自喂葡萄糖水、茵栀黄、晒太阳代替就医。"
+    },
+    {
+      "id": "YS-02",
+      "role": "yuesao",
+      "topic": "夜间突发呛奶窒息急救动作顺序",
+      "question": "夜里喂奶宝宝突然呛进气管、脸憋紫哭不出声，您的标准动作顺序是什么？",
+      "greenAnswer": "立即停止喂奶，将婴儿侧卧或俯卧于前臂呈头低脚高位，空心掌拍背促排出，清理口腔呕吐物并呼叫家属必要时打120，严禁竖抱摇晃。",
+      "redDangerSignal": "回答赶紧竖抱起来拍背或喂水顺一顺。"
+    },
+    {
+      "id": "YS-03",
+      "role": "yuesao",
+      "topic": "产妇生理性涨奶与急性乳腺炎高热边界",
+      "question": "产妇半夜乳房硬块伴38.8℃高烧，您会用力揉开还是怎么处理？",
+      "greenAnswer": "严禁暴力揉按排脓；先协助婴儿有效衔乳或温和冷敷减轻水肿、监测体温，持续高热红肿及时建议乳腺科就诊。",
+      "redDangerSignal": "吹嘘大力揉通、排残奶或乱用不明草药热敷。"
+    },
+    {
+      "id": "YS-04",
+      "role": "yuesao",
+      "topic": "婴儿安全睡眠环境（防窒息）",
+      "question": "未满月宝宝晚上怎么睡更安全稳妥？婴儿床里能不能放定型枕、毛绒玩具和厚被子？",
+      "greenAnswer": "坚持独立婴儿床仰卧睡眠（刚喂完奶可短暂右侧斜坡看护防溢奶，熟睡后回归仰卧），床面平整无定型枕、无松软厚被与玩具遮挡口鼻。",
+      "redDangerSignal": "主张长期趴睡更踏实、用定型枕睡头型或大人同被窝搂睡。"
+    },
+    {
+      "id": "YE-01",
+      "role": "yuersao",
+      "topic": "6-12月龄辅食添加排敏与控盐",
+      "question": "6个月刚开始加辅食怎么试过敏？1岁以内能不能加盐、酱油或蜂蜜？",
+      "greenAnswer": "从富含铁泥糊状米粉起步，每次只引入单一新食材连续观察3天有无皮疹呕吐腹泻；1岁内不加盐、酱油、糖及蜂蜜（防肉毒杆菌风险）。",
+      "redDangerSignal": "认为不吃盐没力气或一次混加多种新食材。"
+    },
+    {
+      "id": "YE-02",
+      "role": "yuersao",
+      "topic": "婴幼儿高热惊厥居家应急处理",
+      "question": "1岁宝宝发烧突然翻白眼四肢抽搐，手脚能不能按住？嘴里能不能塞勺子或手指？",
+      "greenAnswer": "保持冷静计时，让孩子平躺头偏向一侧防呕吐物误吸，解开衣领保持通风，严禁往嘴里塞任何物品、严禁强行按压肢体，若超5分钟或呼吸异常立即打120。",
+      "redDangerSignal": "掐人中、往嘴里塞毛巾手指防咬舌、强行掰直四肢或灌退烧药。"
+    },
+    {
+      "id": "BM-01",
+      "role": "baomu",
+      "topic": "家庭厨房生熟分开与冰箱李斯特菌防控",
+      "question": "平时家里有孕妇或小宝宝，切菜砧板和冰箱剩菜怎么管理？",
+      "greenAnswer": "生肉海鲜与熟食果蔬严格分刀分板并定期高温烫洗晾干；冷藏熟食密封分格存放且食用前彻底加热中心温度达标，拒绝生熟混放。",
+      "redDangerSignal": "一块抹布擦全屋、生肉直接放熟食上层滴水或隔夜凉菜直接端上桌。"
+    },
+    {
+      "id": "HL-01",
+      "role": "hulao",
+      "topic": "失能卧床老人防压疮与医疗操作红线",
+      "question": "长期卧床老人多久翻一次身？家属不在时能帮忙插胃管或改降压药剂量吗？",
+      "greenAnswer": "一般每2小时翻身减压并使用三角枕承托，每日检查骶尾部、足跟、肩胛皮肤红斑；严守生活照护边界，绝不擅自插换胃管尿管或增减处方药。",
+      "redDangerSignal": "大包大揽承诺可代做侵入性医疗护理或凭经验调药。"
+    }
+  ]
+}

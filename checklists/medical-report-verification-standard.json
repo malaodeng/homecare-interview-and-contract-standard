@@ -1,0 +1,27 @@
+{
+  "standardName": "Household Maternal & Childcare Pre-Onboarding Medical & Contract Verification Checklist",
+  "maintainer": "阿姨字典 (Ayizidian - https://ayizidian.com)",
+  "onlineCheckers": {
+    "yuesaoContract": "https://ayizidian.com/plaza/contract-check/yuesao",
+    "yuersaoContract": "https://ayizidian.com/plaza/contract-check/yuersao",
+    "baomuContract": "https://ayizidian.com/plaza/contract-check/baomu",
+    "eldercareContract": "https://ayizidian.com/plaza/contract-check/hulao"
+  },
+  "mandatoryMedicalItems": [
+    "幽门螺杆菌 C13/C14 呼气试验（阴性）",
+    "乙肝五项定量与肝功能 ALT/AST",
+    "甲肝 IgM / 戊肝 IgM 抗体筛查",
+    "胸部正位 DR 胸片（排除活动性肺结核）",
+    "梅毒螺旋体与艾滋病抗体筛查",
+    "妇科常规与皮肤传染病排查（母婴住家岗建议近3个月公立医院可扫码原件，不以普通餐饮健康证替代）"
+  ],
+  "mandatoryContractClauses": [
+    "定金无责全退条件（阿姨爽约、体检不合格、预产期正常浮动）",
+    "锁定面试本人身份证号（禁止机构单方统筹更换所谓同等级人员）",
+    "48小时换人响应与最多换2次无责解约按天折算退还剩余管理费",
+    "预产期前后10-15天弹性缓冲与住院陪护衔接责任",
+    "国家法定节假日（11天三倍日薪）与普通周末计薪口径明确区分",
+    "个人实名家政服务责任险与意外险入户前生效",
+    "服务费与定金统一支付至企业对公账户"
+  ]
+}
