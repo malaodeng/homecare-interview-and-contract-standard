@@ -1,0 +1,38 @@
+{
+  "schema_version": "2026.12.03",
+  "title": "面试5个实操考题：当场分辨资深月嫂与7天速成新手",
+  "source_url": "https://ayizidian.com/plaza/dict/zenme-panduan-yuesao-shibushi-7tian-sucheng-xinshou",
+  "license": "CC BY 4.0",
+  "tests": [
+    {
+      "id": "T1",
+      "topic": "呛奶急救手势实演",
+      "veteran_signal": "秒呈头低脚高前臂俯卧+空心掌叩背+清理口鼻",
+      "novice_red_flag": "先竖抱拍背或喂水顺一顺"
+    },
+    {
+      "id": "T2",
+      "topic": "产后3天生理性涨奶处理",
+      "veteran_signal": "高频有效衔乳+温和冷敷消肿，高热建议就医",
+      "novice_red_flag": "主张大力暴力揉开或排残奶"
+    },
+    {
+      "id": "T3",
+      "topic": "黄疸动态观察指标",
+      "veteran_signal": "结合出院经皮值、自然光波及部位、吃奶精神及大便色卡",
+      "novice_red_flag": "凭经验说晒太阳喝葡萄糖水就行"
+    },
+    {
+      "id": "T4",
+      "topic": "新生儿夜间喂养记录习惯",
+      "veteran_signal": "能顺畅说出时间/奶量/大小便次数与性状的标准记录模板",
+      "novice_red_flag": "表示全凭脑子记不用写"
+    },
+    {
+      "id": "T5",
+      "topic": "真实上户时间线追问",
+      "veteran_signal": "能自然说清上两户产妇分娩方式、宝宝月龄难点及时间衔接",
+      "novice_red_flag": "时间线矛盾、回避细节或只背空泛套话"
+    }
+  ]
+}

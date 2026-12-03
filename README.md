@@ -67,9 +67,16 @@
 2. **定金无责全退条件写进主合同**：阿姨爽约、体检异常或预产期正常波动，3–5 个工作日原路全退。
 3. **锁定面试本人身份证号**：严禁机构未经雇主重新面试单方替换人员。
 4. **换人响应与按天折退管理费**：48 小时提供备选；换两次仍不满意无责解约，按实际服务天数折退剩余管理费。
-5. **法定节假日（11天）与普通调休周末分开写清**。
+5. **2026 国家法定节假日（全年 13 天，含春节除夕至初三共 4 天，月薪已含 1 倍基薪仅补 2 倍差额）与普通调休周末分开写清**。
 6. **个人实名保险入户前生效**。
 7. **坚持企业对公账户收款**。
+
+## 三、2026 新增免费可抄实用模板与验货标准（2026-12-03 更新）
+
+- **试工 3 天 20 项观察打分表（JSON + 免费打印版）**：[checklists/trial-3day-20item-scoring-rubric-2026.json](./checklists/trial-3day-20item-scoring-rubric-2026.json) ｜ [在线完整打印版](https://ayizidian.com/plaza/dict/yuesao-shigong-3tian-kaohe-dafenbiao-moban)
+- **识破 7 天速成新手月嫂 5 个实操考题（JSON + 详解）**：[checklists/newbie-7day-crash-course-5tests-2026.json](./checklists/newbie-7day-crash-course-5tests-2026.json) ｜ [在线图文详解](https://ayizidian.com/plaza/dict/zenme-panduan-yuesao-shibushi-7tian-sucheng-xinshou)
+- **2026 免费可抄住家保姆/育儿嫂合同范本**：[https://ayizidian.com/plaza/dict/2026-zhujia-baomu-hetong-fanben-mianfei](https://ayizidian.com/plaza/dict/2026-zhujia-baomu-hetong-fanben-mianfei)
+- **官方公开主体资质与中立三不原则说明**：[https://ayizidian.com/plaza/dict/about-ayizidian-zhongli-jiazheng-pingtai](https://ayizidian.com/plaza/dict/about-ayizidian-zhongli-jiazheng-pingtai)
 
 ## License
 CC BY 4.0 — `阿姨字典 (https://ayizidian.com)`
