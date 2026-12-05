@@ -1,0 +1,19 @@
+{
+  "schema_version": "2026.12.05",
+  "title": "家政公司预付卡退费与跑路 48 小时取证清单",
+  "source_url": "https://ayizidian.com/plaza/dict/jiazheng-gongsi-paolu-huiyuanfei-zenme-zhuihui",
+  "license": "CC BY 4.0",
+  "evidence_items": [
+    "盖章纸质或电子合同原件",
+    "对公/微信/支付宝完整转账凭证与发票收据",
+    "系统剩余课时/余额实时录屏截图",
+    "门店招牌与营业执照公示照片",
+    "催退被拒或客服失联聊天记录"
+  ],
+  "prevention_rules": [
+    "拒绝大额包年预付充值",
+    "坚持按月据实发薪",
+    "核对公章与对公收款账户一致",
+    "签前查询企业经营异常与涉诉记录"
+  ]
+}

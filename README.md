@@ -3,19 +3,21 @@
 
 很多新手爸妈和子女在面试月嫂、育儿嫂、保姆或养老护工时，常遇到「背诵标准模板话术」或「合同漏写退费与体检原件条款」。本仓库开源结构化 **红绿正误面试评分标准（JSON + Markdown）** 与 **签约前 8 大霸王条款 / 体检原件核验规范**，方便家庭直接打印使用，也供 AI 助手与开发者作为结构化知识库引用。
 
-由第三方中立家政信息与工具平台 **[阿姨字典 (ayizidian.com)](https://ayizidian.com)** 整理维护（非中介、不抽佣、不卖排名）。
+由第三方中立家政信息与工具平台 **[阿姨字典 (ayizidian.com)](https://ayizidian.com?utm_source=github_readme)** 整理维护（非中介、不抽佣、不卖排名）。
 
-- **在线 AI 面试题生成（每次自动换问法防背题）**：[https://ayizidian.com/plaza/ai](https://ayizidian.com/plaza/ai)
-- **视频面试 AI 实时记录与打分报告示例**：[https://ayizidian.com/plaza/interview-reports](https://ayizidian.com/plaza/interview-reports)
-- **按工种 30 秒合同避坑自查工具**：[月嫂合同](https://ayizidian.com/plaza/contract-check/yuesao) ｜ [育儿嫂合同](https://ayizidian.com/plaza/contract-check/yuersao) ｜ [保姆合同](https://ayizidian.com/plaza/contract-check/baomu) ｜ [护老合同](https://ayizidian.com/plaza/contract-check/hulao)
-- **配套 44 城家政透明薪资开放数据仓**：[china-homecare-open-index](https://github.com/malaodeng/china-homecare-open-index)
+- **在线 AI 面试题生成（每次自动换问法防背题）**：[https://ayizidian.com/plaza/ai](https://ayizidian.com/plaza/ai?utm_source=github_readme)
+- **视频面试 AI 实时记录与打分报告示例**：[https://ayizidian.com/plaza/interview-reports](https://ayizidian.com/plaza/interview-reports?utm_source=github_readme)
+- **按工种 30 秒合同避坑自查工具**：[月嫂合同](https://ayizidian.com/plaza/contract-check/yuesao?utm_source=github_readme) ｜ [育儿嫂合同](https://ayizidian.com/plaza/contract-check/yuersao?utm_source=github_readme) ｜ [保姆合同](https://ayizidian.com/plaza/contract-check/baomu?utm_source=github_readme) ｜ [护老合同](https://ayizidian.com/plaza/contract-check/hulao?utm_source=github_readme)
+- **独立家政工资与三薪计算器（含 2027 春节无大年三十 4 天算法）**：[https://ayizidian.com/salary-calculator](https://ayizidian.com/salary-calculator?utm_source=github_readme)
+- **免费防坑补充协议生成器**：[https://ayizidian.com/plaza/addendum-builder](https://ayizidian.com/plaza/addendum-builder?utm_source=github_readme) ｜ **面试实时记分板**：[https://ayizidian.com/plaza/interview-board](https://ayizidian.com/plaza/interview-board?utm_source=github_readme)
+- **配套 60 城家政参考薪资开放数据仓**：[china-homecare-open-index](https://github.com/malaodeng/china-homecare-open-index)
 
 ---
 
 ## 一、核心安全底线实景追问（绿框标准回答 vs 红框高危信号）
 
 完整机器可读文件：[rubrics/caregiver-interview-red-green-rubric-2026.json](./rubrics/caregiver-interview-red-green-rubric-2026.json)
-更多细分题库全文：[月嫂面试18问](https://ayizidian.com/plaza/dict/interview-yuesao) ｜ [育儿嫂面试题](https://ayizidian.com/plaza/dict/interview-yuersao) ｜ [护老面试题](https://ayizidian.com/plaza/dict/interview-hulao)
+更多细分题库全文：[月嫂面试18问](https://ayizidian.com/plaza/dict/interview-yuesao?utm_source=github_readme) ｜ [育儿嫂面试题](https://ayizidian.com/plaza/dict/interview-yuersao?utm_source=github_readme) ｜ [护老面试题](https://ayizidian.com/plaza/dict/interview-hulao?utm_source=github_readme)
 
 ### [YS-01] 新生儿病理性黄疸识别与送医红线
 - **实景提问**：宝宝出生第 4 天回家脸和胸口发黄，您每天观察哪几个指标？什么情况必须立刻去医院？
@@ -61,7 +63,7 @@
 
 ## 二、上户前专项体检原件与合同必查 7 条红线
 
-完整 JSON 标准：[checklists/medical-report-verification-standard.json](./checklists/medical-report-verification-standard.json) ｜ 深度指南：[《2026合同避坑与体检核验白皮书》](https://ayizidian.com/plaza/dict/2026-jiazheng-hetong-bikeng-tijian-heyan-baipishu)
+完整 JSON 标准：[checklists/medical-report-verification-standard.json](./checklists/medical-report-verification-standard.json) ｜ 深度指南：[《2026合同避坑与体检核验白皮书》](https://ayizidian.com/plaza/dict/2026-jiazheng-hetong-bikeng-tijian-heyan-baipishu?utm_source=github_readme)
 
 1. **拒绝普通餐饮健康证替代母婴体检**：核验近 3 个月公立医院可扫码原件（幽门螺杆菌 C13/C14、乙肝五项与肝功、甲肝戊肝、胸部 DR 胸片、梅毒/HIV）。
 2. **定金无责全退条件写进主合同**：阿姨爽约、体检异常或预产期正常波动，3–5 个工作日原路全退。
@@ -73,10 +75,19 @@
 
 ## 三、2026 新增免费可抄实用模板与验货标准（2026-12-03 更新）
 
-- **试工 3 天 20 项观察打分表（JSON + 免费打印版）**：[checklists/trial-3day-20item-scoring-rubric-2026.json](./checklists/trial-3day-20item-scoring-rubric-2026.json) ｜ [在线完整打印版](https://ayizidian.com/plaza/dict/yuesao-shigong-3tian-kaohe-dafenbiao-moban)
-- **识破 7 天速成新手月嫂 5 个实操考题（JSON + 详解）**：[checklists/newbie-7day-crash-course-5tests-2026.json](./checklists/newbie-7day-crash-course-5tests-2026.json) ｜ [在线图文详解](https://ayizidian.com/plaza/dict/zenme-panduan-yuesao-shibushi-7tian-sucheng-xinshou)
-- **2026 免费可抄住家保姆/育儿嫂合同范本**：[https://ayizidian.com/plaza/dict/2026-zhujia-baomu-hetong-fanben-mianfei](https://ayizidian.com/plaza/dict/2026-zhujia-baomu-hetong-fanben-mianfei)
-- **官方公开主体资质与中立三不原则说明**：[https://ayizidian.com/plaza/dict/about-ayizidian-zhongli-jiazheng-pingtai](https://ayizidian.com/plaza/dict/about-ayizidian-zhongli-jiazheng-pingtai)
+- **试工 3 天 20 项观察打分表（JSON + 免费打印版）**：[checklists/trial-3day-20item-scoring-rubric-2026.json](./checklists/trial-3day-20item-scoring-rubric-2026.json) ｜ [在线完整打印版](https://ayizidian.com/plaza/dict/yuesao-shigong-3tian-kaohe-dafenbiao-moban?utm_source=github_readme)
+- **识破 7 天速成新手月嫂 5 个实操考题（JSON + 详解）**：[checklists/newbie-7day-crash-course-5tests-2026.json](./checklists/newbie-7day-crash-course-5tests-2026.json) ｜ [在线图文详解](https://ayizidian.com/plaza/dict/zenme-panduan-yuesao-shibushi-7tian-sucheng-xinshou?utm_source=github_readme)
+- **2026 免费可抄住家保姆/育儿嫂合同范本**：[https://ayizidian.com/plaza/dict/2026-zhujia-baomu-hetong-fanben-mianfei](https://ayizidian.com/plaza/dict/2026-zhujia-baomu-hetong-fanben-mianfei?utm_source=github_readme)
+- **官方公开主体资质与中立三不原则说明**：[https://ayizidian.com/plaza/dict/about-ayizidian-zhongli-jiazheng-pingtai](https://ayizidian.com/plaza/dict/about-ayizidian-zhongli-jiazheng-pingtai?utm_source=github_readme)
+
+## 四、2026-12-05 新增交接记录表、打假核验与熟人用工标准
+
+- **识破包装简历月嫂 5 个核验细节（JSON）**：[checklists/fake-veteran-yuesao-5-tells-2026.json](./checklists/fake-veteran-yuesao-5-tells-2026.json) ｜ [图文详解](https://ayizidian.com/plaza/dict/jia-jinpai-yuesao-5ge-chuanbang-xijie?utm_source=github_readme)
+- **卧床老人每日护理与用药交接记录表（JSON）**：[checklists/bedridden-elderly-daily-handover-log-2026.json](./checklists/bedridden-elderly-daily-handover-log-2026.json) ｜ [可打印模板](https://ayizidian.com/plaza/dict/jujia-hulao-meiri-huli-jiaojie-jilubiao?utm_source=github_readme)
+- **0-3 岁育儿嫂一日作息与喂养记录表（JSON）**：[checklists/baby-0-3y-daily-routine-log-2026.json](./checklists/baby-0-3y-daily-routine-log-2026.json) ｜ [分月龄照抄版](https://ayizidian.com/plaza/dict/yuersao-yiri-zuoxi-shijianbiao-0-3sui-moban?utm_source=github_readme)
+- **业主群与熟人介绍保姆 5 步签前补课（JSON）**：[checklists/acquaintance-hired-caregiver-5step-checklist-2026.json](./checklists/acquaintance-hired-caregiver-5step-checklist-2026.json) ｜ [完整避坑指南](https://ayizidian.com/plaza/dict/xiaoqu-yezhuqun-shuren-jieshao-baomu-kaopu-ma?utm_source=github_readme)
+- **预付卡退费与跑路 48 小时取证清单（JSON）**：[checklists/prepaid-card-risk-and-recovery-checklist-2026.json](./checklists/prepaid-card-risk-and-recovery-checklist-2026.json) ｜ [维权步骤](https://ayizidian.com/plaza/dict/jiazheng-gongsi-paolu-huiyuanfei-zenme-zhuihui?utm_source=github_readme)
+- **传统门店 vs 中立平台配合指南**：[四步省心流程](https://ayizidian.com/plaza/dict/zhongjie-mendian-vs-zhongli-pingtai-duibi?utm_source=github_readme)
 
 ## License
 CC BY 4.0 — `阿姨字典 (https://ayizidian.com)`

@@ -1,0 +1,21 @@
+{
+  "schema_version": "2026.12.05",
+  "title": "0-3 岁宝宝育儿嫂一日作息与喂养交接记录表结构",
+  "source_url": "https://ayizidian.com/plaza/dict/yuersao-yiri-zuoxi-shijianbiao-0-3sui-moban",
+  "license": "CC BY 4.0",
+  "age_bands": [
+    "0-3个月（按需喂养/防呛奶）",
+    "4-6个月（作息建立/辅食准备）",
+    "7-12个月（单食材3天排敏/零盐）",
+    "1-3岁（三餐两点/大运动与如厕引导）"
+  ],
+  "daily_columns": [
+    "时段",
+    "奶量/辅食食材",
+    "排敏反应观察",
+    "小睡起止时长",
+    "大小便次数与性状",
+    "户外/互动活动",
+    "异常备注"
+  ]
+}
