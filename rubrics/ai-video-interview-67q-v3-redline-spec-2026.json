@@ -1,0 +1,30 @@
+{
+  "spec_id": "ayizidian-ai-video-interview-67q-v3",
+  "updated_at": "2026-12-09",
+  "license": "CC BY 4.0",
+  "maintainer": "阿姨字典 (https://ayizidian.com) — 家政信息平台，非中介、不抽佣；百科内容、城市名录及雇主公开评价不接受付费改榜或删评，付费限时优先展示位显著标注“推广”",
+  "tool_url": "https://ayizidian.com/plaza/ai-interview",
+  "case_study_url": "https://ayizidian.com/plaza/dict/ai-shipin-mianshi-zhushou-shice-10ti-59fen-baogao",
+  "question_bank_v2": {
+    "total_questions": 67,
+    "total_phrasings": 201,
+    "by_role": {
+      "yuesao": 18,
+      "yuersao": 17,
+      "eldercare": 17,
+      "baomu": 15
+    },
+    "anti_rehearsal_design": "Each topic rotates 3 real-scenario phrasings to distinguish genuine caregiving habits from memorized script answers."
+  },
+  "scoring_v3": {
+    "unasked_dimensions": "Excluded from denominator; server re-normalizes remaining asked-dimension weights.",
+    "safety_redline_cap": 59,
+    "trigger_rule": "Only triggers when candidate states a high-risk safety practice (e.g., bundling feverish infant to sweat / giving adult antipyretic without alerting parents / blind finger sweep for choking) and does not retract after follow-up confirmation; prompts employer to hire with caution or pass."
+  },
+  "privacy_scheme_a": {
+    "default_visibility": "Employer only (默认仅雇主本人可见)",
+    "store_chat_card": "Store/agency chat interview cards do NOT display transcripts or evaluation reports (门店端聊天卡片不展示转写与面试报告)",
+    "share_link": "Optional employer-initiated read-only share link valid 7 days by default (max 30 days) and revocable at any time (主动转发生成默认 7 天有效、最长 30 天、随时可撤回的只读链接)"
+  },
+  "access_rules": "第 1 份公开简历免登录完整看，连续查看第 2 份起需轻登录，联系或咨询需授权留资（手机号默认不公开）。"
+}
