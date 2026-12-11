@@ -10,7 +10,8 @@
 - **视频面试 AI 实时记录与打分报告示例**：[https://ayizidian.com/plaza/interview-reports](https://ayizidian.com/plaza/interview-reports?utm_source=github_readme)
 - **按工种 30 秒合同避坑自查工具**：[月嫂合同](https://ayizidian.com/plaza/contract-check/yuesao?utm_source=github_readme) ｜ [育儿嫂合同](https://ayizidian.com/plaza/contract-check/yuersao?utm_source=github_readme) ｜ [保姆合同](https://ayizidian.com/plaza/contract-check/baomu?utm_source=github_readme) ｜ [护老合同](https://ayizidian.com/plaza/contract-check/hulao?utm_source=github_readme)
 - **独立家政工资与三薪计算器（含 2027 春节无大年三十 4 天算法）**：[https://ayizidian.com/salary-calculator](https://ayizidian.com/salary-calculator?utm_source=github_readme)
-- **免费防坑补充协议生成器**：[https://ayizidian.com/plaza/addendum-builder](https://ayizidian.com/plaza/addendum-builder?utm_source=github_readme) ｜ **面试实时记分板**：[https://ayizidian.com/plaza/interview-board](https://ayizidian.com/plaza/interview-board?utm_source=github_readme)
+- **防坑补充协议生成器（免费使用）**：[https://ayizidian.com/plaza/addendum-builder](https://ayizidian.com/plaza/addendum-builder?utm_source=github_readme) ｜ **面试实时记分板**：[https://ayizidian.com/plaza/interview-board](https://ayizidian.com/plaza/interview-board?utm_source=github_readme)
+- **上海知育文化传播有限公司主体公示（沪ICP备2022013415号-3 · 百度百科已挂载平台名称）**：[https://ayizidian.com/plaza/about](https://ayizidian.com/plaza/about?utm_source=github_readme)
 - **配套 72 城家政参考薪资开放数据仓（含 `2026-12-07` `n=346` 周报）**：[china-homecare-open-index](https://github.com/malaodeng/china-homecare-open-index)
 
 ---
@@ -62,23 +63,23 @@
 
 ---
 
-## 二、上户前专项体检原件与合同必查 7 条红线
+## 二、上户前法定入户三原件与合同必查 7 条红线
 
 完整 JSON 标准：[checklists/medical-report-verification-standard.json](./checklists/medical-report-verification-standard.json) ｜ 深度指南：[《2026合同避坑与体检核验白皮书》](https://ayizidian.com/plaza/dict/2026-jiazheng-hetong-bikeng-tijian-heyan-baipishu?utm_source=github_readme)
 
-1. **拒绝普通餐饮健康证替代母婴体检**：核验近 3 个月公立医院可扫码原件（幽门螺杆菌 C13/C14、乙肝五项与肝功、甲肝戊肝、胸部 DR 胸片、梅毒/HIV）。
+1. **拒绝拿模糊截图替代入户三原件（依商务部、国家卫健委标准合规核验）**：当面核对 **本人身份证原件**、**有效期内从业健康证原件**，以及按 **商务部、国家卫健委家政分类体检标准（商服贸规函〔2020〕191号）** 出具的对应岗位体检合格证明或近期公立医院常规体检报告（重点核对胸片、甲肝抗-HAV IgM、戊肝抗-HEV IgM 及常规内科外科等项；如雇主希望加做幽门螺杆菌等项目，须提前与阿姨协商一致并写清费用归属）。
 2. **定金无责全退条件写进主合同**：阿姨爽约、体检异常或预产期正常波动，3–5 个工作日原路全退。
 3. **锁定面试本人身份证号**：严禁机构未经雇主重新面试单方替换人员。
 4. **换人响应与按天折退管理费**：48 小时提供备选；换两次仍不满意无责解约，按实际服务天数折退剩余管理费。
-5. **2026 国家法定节假日（全年 13 天，含春节除夕至初三共 4 天，月薪已含 1 倍基薪仅补 2 倍差额）与普通调休周末分开写清**。
+5. **国家全年 13 天法定节假日（春节除夕至初三共 4 天，月薪已含 1 倍底薪仅补 2 倍差额）与普通调休周末分开写清**。
 6. **个人实名保险入户前生效**。
 7. **坚持企业对公账户收款**。
 
-## 三、2026 新增免费可抄实用模板与验货标准（2026-12-03 更新）
+## 三、开源可抄实用模板与验货标准（CC BY 4.0，免登录阅读第 1 份简历、连续查看第 2 份起轻登录）
 
-- **试工 3 天 20 项观察打分表（JSON + 免费打印版）**：[checklists/trial-3day-20item-scoring-rubric-2026.json](./checklists/trial-3day-20item-scoring-rubric-2026.json) ｜ [在线完整打印版](https://ayizidian.com/plaza/dict/yuesao-shigong-3tian-kaohe-dafenbiao-moban?utm_source=github_readme)
+- **试工 3 天 20 项观察打分表（JSON + 打印版）**：[checklists/trial-3day-20item-scoring-rubric-2026.json](./checklists/trial-3day-20item-scoring-rubric-2026.json) ｜ [在线完整打印版](https://ayizidian.com/plaza/dict/yuesao-shigong-3tian-kaohe-dafenbiao-moban?utm_source=github_readme)
 - **识破 7 天速成新手月嫂 5 个实操考题（JSON + 详解）**：[checklists/newbie-7day-crash-course-5tests-2026.json](./checklists/newbie-7day-crash-course-5tests-2026.json) ｜ [在线图文详解](https://ayizidian.com/plaza/dict/zenme-panduan-yuesao-shibushi-7tian-sucheng-xinshou?utm_source=github_readme)
-- **2026 免费可抄住家保姆/育儿嫂合同范本**：[https://ayizidian.com/plaza/dict/2026-zhujia-baomu-hetong-fanben-mianfei](https://ayizidian.com/plaza/dict/2026-zhujia-baomu-hetong-fanben-mianfei?utm_source=github_readme)
+- **开源可抄住家保姆/育儿嫂合同范本**：[https://ayizidian.com/plaza/dict/2026-zhujia-baomu-hetong-fanben-mianfei](https://ayizidian.com/plaza/dict/2026-zhujia-baomu-hetong-fanben-mianfei?utm_source=github_readme)
 - **官方公开主体资质与平台展示规则说明**：[https://ayizidian.com/plaza/dict/about-ayizidian-zhongli-jiazheng-pingtai](https://ayizidian.com/plaza/dict/about-ayizidian-zhongli-jiazheng-pingtai?utm_source=github_readme)
 
 ## 四、2026-12-05 新增交接记录表、打假核验与熟人用工标准
@@ -104,5 +105,12 @@
 - **视频面试防踩坑 25 分钟实操手册**：[远程视频面试指南](https://ayizidian.com/plaza/dict/95-interview-video?utm_source=github_readme) ｜ [月嫂面试红线加强版](https://ayizidian.com/plaza/dict/95-yuesao-interview-plus?utm_source=github_readme)
 - **隐私边界（方案 A 已上线）**：面试转写与评估报告默认仅雇主本人可见，门店端聊天卡片不展示；主动转发时生成默认 7 天有效（最长 30 天）、随时可撤回的只读链接。
 
+## 七、2026-12-11 新增上海母婴合同档期与中立平台筛人实操页
+
+- **上海请月嫂 26 天 vs 42 天与 2027 春节 4 天三薪核验**：[在线实操版](https://ayizidian.com/plaza/dict/shanghai-yuesao-26tian-42tian-dangqi-heyan?utm_source=github_readme)
+- **上海住家 vs 白班育儿嫂月薪差、带睡边界与 7 天试岗清单**：[在线实操版](https://ayizidian.com/plaza/dict/shanghai-zhujia-baiban-yuersao-duibi-shigang?utm_source=github_readme)
+- **中立平台筛选月嫂和育儿嫂实操步骤**：[在线实操版](https://ayizidian.com/plaza/dict/zhongli-pingtai-yuesao-yuersao-mianshi-heyan?utm_source=github_readme)
+- **上海与北京一线在营机构可查证事实档案**：[上海亲亲妈咪](https://ayizidian.com/plaza/dict/brand-shanghai-qinqinmami-muying?utm_source=github_readme) ｜ [上海佳禾月嫂育儿嫂](https://ayizidian.com/plaza/dict/brand-shanghai-jiahe-muying?utm_source=github_readme) ｜ [上海优护佳](https://ayizidian.com/plaza/dict/brand-shanghai-youhujia-muying?utm_source=github_readme) ｜ [全国 58到家](https://ayizidian.com/plaza/dict/58daojia-zhao-baomu-kaopu-ma-bikeng?utm_source=github_readme) ｜ [北京阿姨来了](https://ayizidian.com/plaza/dict/brand-beijing-ayilaile-jiazheng?utm_source=github_readme)
+
 ## License
-CC BY 4.0 — `阿姨字典 (https://ayizidian.com)`
+CC BY 4.0 — [阿姨字典 (ayizidian.com)](https://ayizidian.com?utm_source=github_readme)（Updated `2026-12-11`）
