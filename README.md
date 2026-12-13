@@ -11,8 +11,9 @@
 - **按工种 30 秒合同避坑自查工具**：[月嫂合同](https://ayizidian.com/plaza/contract-check/yuesao?utm_source=github_readme) ｜ [育儿嫂合同](https://ayizidian.com/plaza/contract-check/yuersao?utm_source=github_readme) ｜ [保姆合同](https://ayizidian.com/plaza/contract-check/baomu?utm_source=github_readme) ｜ [护老合同](https://ayizidian.com/plaza/contract-check/hulao?utm_source=github_readme)
 - **独立家政工资与三薪计算器（含 2027 春节无大年三十 4 天算法）**：[https://ayizidian.com/salary-calculator](https://ayizidian.com/salary-calculator?utm_source=github_readme)
 - **防坑补充协议生成器（免费使用）**：[https://ayizidian.com/plaza/addendum-builder](https://ayizidian.com/plaza/addendum-builder?utm_source=github_readme) ｜ **面试实时记分板**：[https://ayizidian.com/plaza/interview-board](https://ayizidian.com/plaza/interview-board?utm_source=github_readme)
+- **家政口碑馆与 15 家在营品牌工商核验总目录（2026-12-13 新上线）**：[https://ayizidian.com/plaza/brands](https://ayizidian.com/plaza/brands?utm_source=github_readme) ｜ [点评高星 4 盲区与口碑投诉核验指南](https://ayizidian.com/plaza/dict/jiazheng-gongsi-koubei-pingjia-tousu-zenme-cha?utm_source=github_readme)
 - **上海知育文化传播有限公司主体公示（沪ICP备2022013415号-3 · 百度百科已挂载平台名称）**：[https://ayizidian.com/plaza/about](https://ayizidian.com/plaza/about?utm_source=github_readme)
-- **配套 72 城家政参考薪资开放数据仓（含 `2026-12-07` `n=346` 周报）**：[china-homecare-open-index](https://github.com/malaodeng/china-homecare-open-index)
+- **配套 72 城家政参考薪资开放数据仓（含 15 家在营品牌目录与周报）**：[china-homecare-open-index](https://github.com/malaodeng/china-homecare-open-index)
 
 ---
 
@@ -112,5 +113,11 @@
 - **中立平台筛选月嫂和育儿嫂实操步骤**：[在线实操版](https://ayizidian.com/plaza/dict/zhongli-pingtai-yuesao-yuersao-mianshi-heyan?utm_source=github_readme)
 - **上海与北京一线在营机构可查证事实档案**：[上海亲亲妈咪](https://ayizidian.com/plaza/dict/brand-shanghai-qinqinmami-muying?utm_source=github_readme) ｜ [上海佳禾月嫂育儿嫂](https://ayizidian.com/plaza/dict/brand-shanghai-jiahe-muying?utm_source=github_readme) ｜ [上海优护佳](https://ayizidian.com/plaza/dict/brand-shanghai-youhujia-muying?utm_source=github_readme) ｜ [全国 58到家](https://ayizidian.com/plaza/dict/58daojia-zhao-baomu-kaopu-ma-bikeng?utm_source=github_readme) ｜ [北京阿姨来了](https://ayizidian.com/plaza/dict/brand-beijing-ayilaile-jiazheng?utm_source=github_readme)
 
+## 八、2026-12-13 新增：家政口碑馆 15 家在营核验档案、点评高星 4 盲区与上海徐汇/浦东选人清单
+
+- **家政机构口碑与签前核验清单（JSON，CC BY 4.0）**：[checklists/brand-reputation-and-review-verification-2026.json](./checklists/brand-reputation-and-review-verification-2026.json) ｜ [点评高星 4 盲区与签前核验详解](https://ayizidian.com/plaza/dict/jiazheng-gongsi-koubei-pingjia-tousu-zenme-cha?utm_source=github_readme)
+- **家政口碑馆总目录（15 家 2026 在营核验档案，0 费用免费认领与申诉）**：[https://ayizidian.com/plaza/brands](https://ayizidian.com/plaza/brands?utm_source=github_readme) ｜ [深圳多喜娃](https://ayizidian.com/plaza/brands/brand-shenzhen-duoxiwa-muying?utm_source=github_readme) ｜ [北京柚妈柚子](https://ayizidian.com/plaza/brands/brand-beijing-youmayouzi-muying?utm_source=github_readme) ｜ [上海福寿康护老](https://ayizidian.com/plaza/brands/brand-shanghai-fushoukang-hulao?utm_source=github_readme) ｜ [上海瑞泉秋歌](https://ayizidian.com/plaza/brands/brand-shanghai-ruiquan-qiuge-huli?utm_source=github_readme)
+- **上海徐汇和浦东请育儿嫂怎么选（片区通勤、住家带睡与签前核验要点）**：[在线实操版](https://ayizidian.com/plaza/dict/shanghai-xuhui-pudong-yuersao-xuanren-zhinan?utm_source=github_readme)
+
 ## License
-CC BY 4.0 — [阿姨字典 (ayizidian.com)](https://ayizidian.com?utm_source=github_readme)（Updated `2026-12-11`）
+CC BY 4.0 — [阿姨字典 (ayizidian.com)](https://ayizidian.com?utm_source=github_readme)（Updated `2026-12-13`）

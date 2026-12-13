@@ -1,0 +1,37 @@
+{
+  "standard": "Domestic Service Agency Reputation & Pre-Deposit Verification Checklist (2026)",
+  "updatedAt": "2026-12-13",
+  "license": "CC BY 4.0",
+  "source": "https://ayizidian.com/plaza/dict/jiazheng-gongsi-koubei-pingjia-tousu-zenme-cha",
+  "brandHub": "https://ayizidian.com/plaza/brands",
+  "neutralityPolicy": "Employer reviews, complaint records, and official brand claims/appeals on Ayizidian are processed with zero fee and never altered for payment.",
+  "fourReviewBlindspots": [
+    {
+      "id": "RB-01",
+      "title": "Incentivized high-star reviews do not equal specific caregiver quality",
+      "check": "Separate store-front reception scores from the actual caregiver's real-life interview performance, hands-on habits, and written service boundaries."
+    },
+    {
+      "id": "RB-02",
+      "title": "Storefront brand name may differ from actual contracting legal entity",
+      "check": "Verify the exact corporate full name, unified social credit code, and whether the signing entity is a headquarters branch or an independent franchisee."
+    },
+    {
+      "id": "RB-03",
+      "title": "Short-term rating snapshots hide refund and replacement execution",
+      "check": "Check written replacement turnaround time, maximum free replacement count, and refund calculation formula in the contract before paying any deposit."
+    },
+    {
+      "id": "RB-04",
+      "title": "Unverified anonymous forum rants vs verifiable public records",
+      "check": "Cross-check official enterprise registry status (active vs deregistered/bankrupt), municipal domestic service credit codes, and documented payment/contract evidence."
+    }
+  ],
+  "fivePreDepositChecks": [
+    "Verify active corporate registration status and matching corporate bank account name (avoid large personal transfers).",
+    "Interview 2 to 3 specific caregivers on live video using scenario-based safety questions before locking a schedule.",
+    "Inspect original ID card, valid health certificate, and compliant public-hospital medical exam report (per MOFCOM/NHC 2020 No. 191 classification) on onboarding day.",
+    "Write trial period (3-7 days) daily settlement rules, replacement SLA, and deposit refund deadlines into the signed addendum.",
+    "Write 2027 Spring Festival 4 statutory days (Eve to Day 3) triple-pay differential (+2x daily wage on top of 1x monthly base) explicitly in writing."
+  ]
+}
