@@ -1,0 +1,75 @@
+{
+  "standard": "2027 Caregiver Anti-Script 6-Dimension Interview & Onboard Day-1 Verification Standard",
+  "edition": "2027",
+  "registryAndPolicyVerifiedAsOf": "2026-12-15",
+  "license": "CC BY 4.0",
+  "publisher": "Ayizidian (https://ayizidian.com)",
+  "tools": {
+    "aiVideoInterview67Q": "https://ayizidian.com/plaza/ai-interview",
+    "salaryCalculator2027": "https://ayizidian.com/salary-calculator",
+    "verifiedBrands21": "https://ayizidian.com/plaza/brands",
+    "contractChecker": "https://ayizidian.com/plaza/contract-check"
+  },
+  "sixAntiScriptInterviewChecks": [
+    {
+      "id": "CHK-01",
+      "dimension": "辅食排敏与婴儿呛噎急救实操",
+      "question": "7月龄新加辅食如何连续3天排敏？宝宝吃软辅食突发憋气哭不出声，第一步做什么动作？",
+      "passSignal": "能清楚说出单一新食材连看3天皮疹/呕吐/大便，以及婴儿头低脚高前臂俯卧背击+胸部冲击步骤，绝不竖抱摇晃或喂水顺气。",
+      "redFlag": "回答拍拍后背喂口水、抠喉咙，或一次混加多种新食材。"
+    },
+    {
+      "id": "CHK-02",
+      "dimension": "无屏幕15分钟居家早教互动",
+      "question": "9月龄宝宝醒着不给看手机和电视，在客厅15分钟怎么安排互动？",
+      "passSignal": "能举出适龄安全动作，如爬行追大球、抓大块蒸软辅食或拉扯大号丝巾抽抽乐并同步语言互动。",
+      "redFlag": "泛泛说陪着玩、念卡片，或推荐有误吞风险的细小颗粒玩具。"
+    },
+    {
+      "id": "CHK-03",
+      "dimension": "夜间38.6℃发热边界与绝不擅自喂药红线",
+      "question": "半夜两点宝宝耳温38.6℃且家长刚睡着，怎么处理？能先喂退烧药或用酒精擦身吗？",
+      "passSignal": "立刻叫醒家长、减少捂热保持通风观察精神状态，绝不私自喂药、绝不用酒精擦浴或捂汗。",
+      "redFlag": "主张先自行喂退烧药、酒精退热或等天亮再告诉家长。"
+    },
+    {
+      "id": "CHK-04",
+      "dimension": "早6:30至晚9:00上一户全天时间线反查",
+      "question": "请按整点复述上一户从早上起床到晚上宝宝入睡的真实分工、洗护和辅食安排。",
+      "passSignal": "奶量、小睡窗口、外出晒太阳时段与清洗消毒顺序连贯一致。",
+      "redFlag": "只重复笼统好评词，问到辅食克数或夜醒间隔即卡壳矛盾。"
+    },
+    {
+      "id": "CHK-05",
+      "dimension": "在岗手机摆放与客厅监控公开约定",
+      "question": "家里公共区域有监控（卧室与卫生间不装），且独自看娃时手机放台面不刷短视频，能否接受？",
+      "passSignal": "坦然接受并在入户前确认紧急电话接听方式和午休看手机时段。",
+      "redFlag": "当场强烈抵触公共区域合规监控，或回避在岗手机约定。"
+    },
+    {
+      "id": "CHK-06",
+      "dimension": "上户首日两份原件与2027法定13天三薪账目",
+      "question": "入户首日当面验本人身份证原件与近3个月公立医院合规体检原件，并在合同写明2027年全年13天法定节假日算法。",
+      "passSignal": "主动配合核验原件，对2027春节仅除夕至初三（2月5日至8日）4天法定三薪且月薪已含1倍仅补2倍差额口径无异议。",
+      "redFlag": "只肯给模糊照片、拿内部培训证顶替体检，或把春节调休日全按三薪算。"
+    }
+  ],
+  "onboardDay1ThreeChecks": [
+    "当面核验本人身份证原件 + 近3个月公立医院合规体检原件（核清姓名、日期与常规项目，拒绝模糊手机截图顶数）。",
+    "对齐随身物品与安全用药底线（不自带不明药膏、偏方或成人常备药接触婴幼儿，所有护理与应急用品由家长统一指定）。",
+    "纸面确认首日交接清单（每日作息、喂奶/辅食记录、客厅监控位置、手机使用边界与2027年全年13天法定节假日算账口径）。"
+  ],
+  "statutoryHoliday2027Spec": {
+    "annualStatutoryDays": 13,
+    "effectiveSince": "2025-01-01",
+    "springFestival2027TriplePayDates": [
+      "2027-02-05 (除夕)",
+      "2027-02-06 (初一)",
+      "2027-02-07 (初二)",
+      "2027-02-08 (初三)"
+    ],
+    "springFestivalTriplePayDays": 4,
+    "extraPayFormula": "monthlySalary / 26 * 2 * workedStatutoryDays (since base 1x daily pay is already included in monthly salary)",
+    "example10000Monthly4DaysExtraCny": 3077
+  }
+}
