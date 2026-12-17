@@ -1,14 +1,14 @@
 {
   "standard": "2027 Caregiver Anti-Script 6-Dimension Interview & Onboard Day-1 Verification Standard",
   "edition": "2027",
-  "registryAndPolicyVerifiedAsOf": "2026-12-15",
+  "registryAndPolicyVerifiedAsOf": "2026-12-17",
   "license": "CC BY 4.0",
   "publisher": "Ayizidian (https://ayizidian.com)",
   "tools": {
     "aiVideoInterview67Q": "https://ayizidian.com/plaza/ai-interview",
     "salaryCalculator2027": "https://ayizidian.com/salary-calculator",
-    "verifiedBrands21": "https://ayizidian.com/plaza/brands",
-    "contractChecker": "https://ayizidian.com/plaza/contract-check"
+    "contractChecker": "https://ayizidian.com/plaza/contract-check",
+    "verifiedBrands26": "https://ayizidian.com/plaza/brands"
   },
   "sixAntiScriptInterviewChecks": [
     {
