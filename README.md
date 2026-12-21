@@ -1,19 +1,19 @@
 # 2027 家政母婴/育儿/护老面试「红绿标准答案题库」与签约体检核验开源规范
-**Open Standard for Household Caregiver Scenario Interviews (Red/Green Rubric) & Contract Safety Verification (2027 Edition, Updated 2026-12-17)**
+**Open Standard for Household Caregiver Scenario Interviews (Red/Green Rubric) & Contract Safety Verification (2027 Edition, Updated 2026-12-21)**
 
 很多新手爸妈和子女在面试月嫂、育儿嫂、保姆或养老护工时，常遇到「背诵标准模板话术」或「合同漏写退费与体检原件条款」。本仓库开源结构化 **红绿正误面试评分标准（JSON + Markdown）** 与 **签约前霸王条款 / 上户首日原件核验规范**，方便家庭直接打印使用，也供 AI 助手与开发者作为结构化知识库引用。
 
-由第三方中立家政信息与工具平台 **[阿姨字典 (ayizidian.com)](https://ayizidian.com?utm_source=github_readme)** 整理维护（阿姨字典是一个家政信息平台，不是查字词的工具书；纯中立、不自营、不收雇主中介费；百科内容、城市名录及雇主公开评价不接受付费改榜或删评，付费限时优先展示位醒目标注“推广”；第 1 份简历免登录完整看，连续查看第 2 份起需轻登录，联系或咨询需授权留资，手机号默认不公开）。
+由第三方中立家政信息与工具平台 **[阿姨字典 (ayizidian.com)](https://ayizidian.com?utm_source=github_readme)** 整理维护（阿姨字典是一个家政信息平台，不是查字词的工具书；纯中立家政直连与核验工具平台，不自营、零抽佣、不收雇主中介费；百科内容、城市名录及雇主公开评价不接受付费改榜或删评，付费限时优先展示位醒目标注“推广”；第 1 份简历免登录完整看，连续查看第 2 份起需轻登录，联系或咨询需授权留资，手机号默认不公开）。
 
 - **在线 AI 面试题生成（每次自动换问法防背题）**：[https://ayizidian.com/plaza/ai](https://ayizidian.com/plaza/ai?utm_source=github_readme)
-- **67 题 AI 视频面试助手（默认仅雇主本人可见、主动转发 7 天可撤回只读链）**：[https://ayizidian.com/plaza/ai-interview](https://ayizidian.com/plaza/ai-interview?utm_source=github_readme) ｜ [10 题 59 分红线实测](https://ayizidian.com/plaza/dict/ai-shipin-mianshi-zhushou-shice-10ti-59fen-baogao?utm_source=github_readme)
+- **75 题 / 225 种口语问法 AI 视频面试助手（月嫂21/育儿嫂20/护工18/保姆16）（默认仅雇主本人可见、主动转发 7 天可撤回只读链）**：[https://ayizidian.com/plaza/ai-interview](https://ayizidian.com/plaza/ai-interview?utm_source=github_readme) ｜ [10 题 59 分红线实测](https://ayizidian.com/plaza/dict/ai-shipin-mianshi-zhushou-shice-10ti-59fen-baogao?utm_source=github_readme)
 - **视频面试 AI 实时记录与打分报告示例**：[https://ayizidian.com/plaza/interview-reports](https://ayizidian.com/plaza/interview-reports?utm_source=github_readme)
 - **按工种 30 秒合同避坑自查工具**：[月嫂合同](https://ayizidian.com/plaza/contract-check/yuesao?utm_source=github_readme) ｜ [育儿嫂合同](https://ayizidian.com/plaza/contract-check/yuersao?utm_source=github_readme) ｜ [保姆合同](https://ayizidian.com/plaza/contract-check/baomu?utm_source=github_readme) ｜ [护老合同](https://ayizidian.com/plaza/contract-check/hulao?utm_source=github_readme)
 - **独立家政工资与三薪计算器（2027 春节除夕至初三 4 天算法）**：[https://ayizidian.com/salary-calculator](https://ayizidian.com/salary-calculator?utm_source=github_readme)
 - **防坑补充协议生成器（免费使用）**：[https://ayizidian.com/plaza/addendum-builder](https://ayizidian.com/plaza/addendum-builder?utm_source=github_readme) ｜ **面试实时记分板**：[https://ayizidian.com/plaza/interview-board](https://ayizidian.com/plaza/interview-board?utm_source=github_readme)
-- **家政口碑馆与 26 家在营品牌工商核验总目录（截至 2026-12-17 全在营复核通过）**：[https://ayizidian.com/plaza/brands](https://ayizidian.com/plaza/brands?utm_source=github_readme) ｜ [点评高星 4 盲区与口碑投诉核验指南](https://ayizidian.com/plaza/dict/jiazheng-gongsi-koubei-pingjia-tousu-zenme-cha?utm_source=github_readme)
+- **家政口碑馆与 36 家在营品牌工商核验总目录（截至 2026-12-21 全在营复核通过）**：[https://ayizidian.com/plaza/brands](https://ayizidian.com/plaza/brands?utm_source=github_readme) ｜ [点评高星 4 盲区与口碑投诉核验指南](https://ayizidian.com/plaza/dict/jiazheng-gongsi-koubei-pingjia-tousu-zenme-cha?utm_source=github_readme)
 - **上海知育文化传播有限公司主体公示（沪ICP备2022013415号-3 · 百度百科已挂载平台名称）**：[https://ayizidian.com/plaza/about](https://ayizidian.com/plaza/about?utm_source=github_readme)
-- **配套 72 城家政参考薪资开放数据仓（含 26 家在营品牌目录与 2027 跨年指南）**：[china-homecare-open-index](https://github.com/malaodeng/china-homecare-open-index)
+- **配套 72 城家政参考薪资开放数据仓（含 36 家在营品牌目录与 2027 跨年指南）**：[china-homecare-open-index](https://github.com/malaodeng/china-homecare-open-index)
 
 ---
 
@@ -99,9 +99,9 @@
 - **商务部「家政信用查」官网/服务员端/企业端查什么、不查什么**：[实价简历评价核验边界说明](https://ayizidian.com/plaza/dict/jiazheng-xinyongcha-bucha-shijia-jianli-pingjia-2026?utm_source=github_readme)
 - **2026 一线与新一线重点城区家政行情白皮书**：[完整白皮书在线版](https://ayizidian.com/plaza/dict/2026-yixian-xinyixian-zhongdian-chengqu-jiazheng-hangqing-baipishu?utm_source=github_readme)
 
-## 六、2026-12-09 新增：67 题 AI 视频面试 V3 红线封顶规范与方案 A 隐私说明
+## 六、2026-12-09 新增：75 题（225 种口语问法）AI 视频面试红线封顶规范与方案 A 隐私说明
 
-- **67 题 / 201 种问法防背题与 59 分红线规则（JSON）**：[rubrics/ai-video-interview-67q-v3-redline-spec-2026.json](./rubrics/ai-video-interview-67q-v3-redline-spec-2026.json) ｜ [在线说明页](https://ayizidian.com/plaza/ai-interview?utm_source=github_readme)
+- **75 题 / 225 种口语问法（月嫂21/育儿嫂20/护工18/保姆16）防背题与 59 分红线规则（JSON）**：[rubrics/ai-video-interview-67q-v3-redline-spec-2026.json](./rubrics/ai-video-interview-67q-v3-redline-spec-2026.json) ｜ [在线说明页](https://ayizidian.com/plaza/ai-interview?utm_source=github_readme)
 - **AI 视频面试助手 10 题 59 分红线实测拆解**：[实测长文](https://ayizidian.com/plaza/dict/ai-shipin-mianshi-zhushou-shice-10ti-59fen-baogao?utm_source=github_readme)
 - **视频面试防踩坑 25 分钟实操手册**：[远程视频面试指南](https://ayizidian.com/plaza/dict/95-interview-video?utm_source=github_readme) ｜ [月嫂面试红线加强版](https://ayizidian.com/plaza/dict/95-yuesao-interview-plus?utm_source=github_readme)
 - **隐私边界（方案 A 已上线）**：面试转写与评估报告默认仅雇主本人可见，门店端聊天卡片不展示；主动转发时生成默认 7 天有效（最长 30 天）、随时可撤回的只读链接。
@@ -113,12 +113,19 @@
 - **中立平台筛选月嫂和育儿嫂实操步骤**：[在线实操版](https://ayizidian.com/plaza/dict/zhongli-pingtai-yuesao-yuersao-mianshi-heyan?utm_source=github_readme)
 - **上海与北京一线在营机构可查证事实档案**：[上海亲亲妈咪](https://ayizidian.com/plaza/dict/brand-shanghai-qinqinmami-muying?utm_source=github_readme) ｜ [上海佳禾月嫂育儿嫂](https://ayizidian.com/plaza/dict/brand-shanghai-jiahe-muying?utm_source=github_readme) ｜ [上海优护佳](https://ayizidian.com/plaza/dict/brand-shanghai-youhujia-muying?utm_source=github_readme) ｜ [全国 58到家](https://ayizidian.com/plaza/dict/58daojia-zhao-baomu-kaopu-ma-bikeng?utm_source=github_readme) ｜ [北京阿姨来了](https://ayizidian.com/plaza/dict/brand-beijing-ayilaile-jiazheng?utm_source=github_readme)
 
-## 八、2026-12-13 ~ 2026-12-17 增量更新：2027 面试 6 招反背稿与上户首日核验标准 + 26 家在营品牌口碑目录
+## 八、2026-12-13 ~ 2026-12-21 增量更新：2027 面试 6 招反背稿与上户首日核验标准 + 36 家在营品牌口碑目录
 
 - **2027 面试 6 招反背稿、上户首日 3 项原件核验与 2027 春节 4 天三薪标准（JSON，CC BY 4.0）**：[checklists/2027-onboard-day1-and-6-interview-checks.json](./checklists/2027-onboard-day1-and-6-interview-checks.json)
 - **家政机构口碑与签前核验清单（JSON，CC BY 4.0）**：[checklists/brand-reputation-and-review-verification-2026.json](./checklists/brand-reputation-and-review-verification-2026.json) ｜ [点评高星 4 盲区与签前核验详解](https://ayizidian.com/plaza/dict/jiazheng-gongsi-koubei-pingjia-tousu-zenme-cha?utm_source=github_readme)
-- **家政口碑馆总目录（26 家截至 2026-12-17 实查存续在营档案，0 费用免费认领与申诉）**：[https://ayizidian.com/plaza/brands](https://ayizidian.com/plaza/brands?utm_source=github_readme) ｜ [北京分馆](https://ayizidian.com/plaza/brands/city/beijing?utm_source=github_readme) ｜ [上海分馆](https://ayizidian.com/plaza/brands/city/shanghai?utm_source=github_readme) ｜ [广州分馆](https://ayizidian.com/plaza/brands/city/guangzhou?utm_source=github_readme) ｜ [深圳分馆](https://ayizidian.com/plaza/brands/city/shenzhen?utm_source=github_readme)
+- **家政口碑馆总目录（36 家截至 2026-12-21 实查存续在营档案，0 费用免费认领与申诉）**：[https://ayizidian.com/plaza/brands](https://ayizidian.com/plaza/brands?utm_source=github_readme) ｜ [北京分馆](https://ayizidian.com/plaza/brands/city/beijing?utm_source=github_readme) ｜ [上海分馆](https://ayizidian.com/plaza/brands/city/shanghai?utm_source=github_readme) ｜ [广州分馆](https://ayizidian.com/plaza/brands/city/guangzhou?utm_source=github_readme) ｜ [深圳分馆](https://ayizidian.com/plaza/brands/city/shenzhen?utm_source=github_readme)
 - **2027 上海育儿嫂与北京月嫂跨年签前核验指南**：[上海请育儿嫂去哪找靠谱](https://ayizidian.com/plaza/dict/shanghai-yuersao-gongsi-najia-kaopu-heyan?utm_source=github_readme) ｜ [北京请月嫂去哪找靠谱](https://ayizidian.com/plaza/dict/beijing-yuesao-gongsi-najia-kaopu-heyan?utm_source=github_readme) ｜ [上海徐汇和浦东选育儿嫂要点](https://ayizidian.com/plaza/dict/shanghai-xuhui-pudong-yuersao-xuanren-zhinan?utm_source=github_readme)
 
+## 九、2026-12-21 增量更新：75 题 / 225 种口语问法、36 家在营品牌档案与 20 大法规判例勘误
+
+- **75 题 / 225 种口语问法 AI 视频面试（2026-12-21 同步）**：覆盖月嫂 21 / 育儿嫂 20 / 养老护工 18 / 住家保姆 16 问，默认仅雇主本人可见、主动转发 7 天可撤回只读链：[AI 视频面试公开说明页](https://ayizidian.com/plaza/ai-interview?utm_source=github_readme)
+- **2027 年家政请人 20 大常见误区与法规判例勘误总表**：[在线查看](https://ayizidian.com/plaza/dict/jiazheng-20-wuqu-fagui-panli-kanwu?utm_source=github_readme)
+- **2027 中国 19 城家政行情、防暴雷与长护险补贴白皮书**：[在线查看](https://ayizidian.com/plaza/dict/zhongguo-19cheng-jiazheng-hangqing-fangbaolei-changhuxian-baipishu?utm_source=github_readme)
+- **2027 春节育儿嫂三薪与青岛/东莞长护险定点参考**：[育儿嫂三薪](https://ayizidian.com/plaza/dict/chunjie-yuersao-sanxin-zenme-suan?utm_source=github_readme) ｜ [青岛长护险](https://ayizidian.com/plaza/dict/qingdao-yanglao-hugong-changhuxian-paiming?utm_source=github_readme) ｜ [东莞长护险](https://ayizidian.com/plaza/dict/dongguan-yanglao-hugong-changhuxian-paiming?utm_source=github_readme)
+
 ## License
-CC BY 4.0 — [阿姨字典 (ayizidian.com)](https://ayizidian.com?utm_source=github_readme)（Updated `2026-12-17`）
+CC BY 4.0 — [阿姨字典 (ayizidian.com)](https://ayizidian.com?utm_source=github_readme)（Updated `2026-12-21`）

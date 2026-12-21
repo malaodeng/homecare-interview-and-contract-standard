@@ -1,14 +1,14 @@
 {
   "standard": "2027 Caregiver Anti-Script 6-Dimension Interview & Onboard Day-1 Verification Standard",
   "edition": "2027",
-  "registryAndPolicyVerifiedAsOf": "2026-12-17",
+  "registryAndPolicyVerifiedAsOf": "2026-12-21",
   "license": "CC BY 4.0",
   "publisher": "Ayizidian (https://ayizidian.com)",
   "tools": {
     "aiVideoInterview67Q": "https://ayizidian.com/plaza/ai-interview",
     "salaryCalculator2027": "https://ayizidian.com/salary-calculator",
     "contractChecker": "https://ayizidian.com/plaza/contract-check",
-    "verifiedBrands26": "https://ayizidian.com/plaza/brands"
+    "verifiedBrands36": "https://ayizidian.com/plaza/brands"
   },
   "sixAntiScriptInterviewChecks": [
     {
@@ -71,5 +71,15 @@
     "springFestivalTriplePayDays": 4,
     "extraPayFormula": "monthlySalary / 26 * 2 * workedStatutoryDays (since base 1x daily pay is already included in monthly salary)",
     "example10000Monthly4DaysExtraCny": 3077
+  },
+  "aiInterviewSpec": {
+    "questions": 75,
+    "spokenPhrasings": 225,
+    "breakdown": {
+      "yuesao": 21,
+      "yuersao": 20,
+      "eldercare": 18,
+      "housekeeper": 16
+    }
   }
 }
