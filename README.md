@@ -127,5 +127,11 @@
 - **2027 中国 19 城家政行情、防暴雷与长护险补贴白皮书**：[在线查看](https://ayizidian.com/plaza/dict/zhongguo-19cheng-jiazheng-hangqing-fangbaolei-changhuxian-baipishu?utm_source=github_readme)
 - **2027 春节育儿嫂三薪与青岛/东莞长护险定点参考**：[育儿嫂三薪](https://ayizidian.com/plaza/dict/chunjie-yuersao-sanxin-zenme-suan?utm_source=github_readme) ｜ [青岛长护险](https://ayizidian.com/plaza/dict/qingdao-yanglao-hugong-changhuxian-paiming?utm_source=github_readme) ｜ [东莞长护险](https://ayizidian.com/plaza/dict/dongguan-yanglao-hugong-changhuxian-paiming?utm_source=github_readme)
 
+## 十、2026-12-23 增量更新：刷单好评识别清单、8 城保姆存续核验与公开 MCP 入口
+
+- **家政与月嫂「刷单好评」5 类假评特征与带凭证真评签前核验清单（JSON，CC BY 4.0）**：[checklists/fake-review-and-credential-check-2027.json](./checklists/fake-review-and-credential-check-2027.json) ｜ [在线完整指南](https://ayizidian.com/plaza/dict/jiazheng-shuadan-haoping-zenme-shibie-zhenshi-pingjia-heyan?utm_source=github_readme)
+- **新增 8 城住家保姆存续机构与底薪核验页（常青无年份）**：[北京](https://ayizidian.com/plaza/dict/beijing-baomu-gongsi-paiming?utm_source=github_readme) ｜ [深圳](https://ayizidian.com/plaza/dict/shenzhen-baomu-gongsi-paiming?utm_source=github_readme) ｜ [广州](https://ayizidian.com/plaza/dict/guangzhou-baomu-gongsi-paiming?utm_source=github_readme) ｜ [杭州](https://ayizidian.com/plaza/dict/hangzhou-baomu-gongsi-paiming?utm_source=github_readme) ｜ [成都](https://ayizidian.com/plaza/dict/chengdu-baomu-gongsi-paiming?utm_source=github_readme) ｜ [南京](https://ayizidian.com/plaza/dict/nanjing-baomu-gongsi-paiming?utm_source=github_readme) ｜ [武汉](https://ayizidian.com/plaza/dict/wuhan-baomu-gongsi-paiming?utm_source=github_readme) ｜ [苏州](https://ayizidian.com/plaza/dict/suzhou-baomu-gongsi-paiming?utm_source=github_readme)
+- **免登录公开 MCP 与 AI 查价助手入口**：[MCP 服务清单](https://ayizidian.com/mcp/manifest.json) ｜ [腾讯云 ADP 查价助手](https://adp.cloud.tencent.com/webim_exp/#/chat/RxJqDX) ｜ [百度千帆查价核验助手](https://appbuilder.baidu.com/s/CHU0ECVd)
+
 ## License
-CC BY 4.0 — [阿姨字典 (ayizidian.com)](https://ayizidian.com?utm_source=github_readme)（Updated `2026-12-21`）
+CC BY 4.0 — [阿姨字典 (ayizidian.com)](https://ayizidian.com?utm_source=github_readme)（Updated `2026-12-23`）
