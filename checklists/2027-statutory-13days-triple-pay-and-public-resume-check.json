@@ -1,0 +1,36 @@
+{
+  "standard": "2027 China Homecare 13-Day Statutory Holiday Triple-Pay & Public Resume Verification Checklist",
+  "updatedAt": "2026-12-25",
+  "license": "CC BY 4.0",
+  "publisher": "阿姨字典 (https://ayizidian.com)",
+  "statutoryHolidays2027": {
+    "totalDays": 13,
+    "springFestivalTriplePayDays": 4,
+    "springFestivalDates": [
+      "2027-02-05 (除夕)",
+      "2027-02-06 (初一)",
+      "2027-02-07 (初二)",
+      "2027-02-08 (初三)"
+    ],
+    "excludedCommonMisconceptions": [
+      "2027-02-04（立春）属普通工作日，非春节法定三薪日",
+      "2027-02-09 至 2027-02-13（初四至初八）属调休休息日，排满月休按平日1倍计薪",
+      "包月工资已含1倍底薪，法定日留岗只需额外补2倍日薪差额，切勿误算成1+3=4倍"
+    ],
+    "extraPayFormula": "在岗法定天数 × (包月工资 ÷ 26) × 2",
+    "calculatorUrl": "https://ayizidian.com/salary-calculator",
+    "whitepaperUrl": "https://ayizidian.com/plaza/dict/quanguo-fading-jiejiari-jiazheng-sanxin-suanxin-baipishu"
+  },
+  "publicResumeVerificationSteps": [
+    "在阿姨字典 18 城公开名录（/find/<city>）直接筛选在岗公开简历，首份完整简历免登录即可看全",
+    "优先核对带凭证核验标识的雇主真实评价（现网已开放 93 份经核验雇主实评公开简历）",
+    "每位在岗阿姨均配专属 AZ+6 短码，家人间可直接分享短码核对工龄、技能与档期，在线沟通默认不向商家暴露雇主个人手机号",
+    "签约上户前仍须当面核验本人身份证原件、有效从业健康证原件及符合商务部/国家卫健委分类标准的近期公立医院体检原件"
+  ],
+  "aiVideoInterviewStandard": {
+    "url": "https://ayizidian.com/plaza/ai-interview",
+    "questionBankSize": 75,
+    "spokenPhrasings": 225,
+    "sessionFormat": "每场随机抽10题防背稿 + 实时语音转文字原话实录 + 四色判定与59分红线封顶报告（免费使用）"
+  }
+}
